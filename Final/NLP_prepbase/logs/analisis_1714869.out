@@ -1,0 +1,139 @@
+========================================================================
+GENERATING ANALYSIS
+========================================================================
+Job ID: 1714869
+Node: gpu-5-43
+Start time: Tue 09 Dec 2025 07:41:51 PM EST
+
+================================================================================
+UNIVERSAL MODEL COMPREHENSIVE ANALYSIS
+================================================================================
+
+Configuration:
+  Horizons: [1, 2, 3]
+  Thresholds: [1, 3, 5, 7]
+  Output: ../analysis_results/
+
+================================================================================
+UNIVERSAL MODEL ANALYSIS
+================================================================================
+Loading test data...
+✓ Loaded 60660 test samples from 52 companies
+Predictions shape: (60660, 3)
+Test data shape: 60660
+
+[1/12] Testing horizon=1d, threshold=1%
+  RoBERTa: F1=0.4744 (n=60660)
+  FinBERT: F1=0.4744 (n=60660)
+  Ensemble: F1=0.4744 (n=60660)
+
+[2/12] Testing horizon=1d, threshold=3%
+  RoBERTa: F1=0.9407 (n=60660)
+  FinBERT: F1=0.9407 (n=60660)
+  Ensemble: F1=0.9407 (n=60660)
+
+[3/12] Testing horizon=1d, threshold=5%
+  RoBERTa: F1=0.9848 (n=60660)
+  FinBERT: F1=0.9848 (n=60660)
+  Ensemble: F1=0.9848 (n=60660)
+
+[4/12] Testing horizon=1d, threshold=7%
+  RoBERTa: F1=0.9942 (n=60660)
+  FinBERT: F1=0.9942 (n=60660)
+  Ensemble: F1=0.9942 (n=60660)
+
+[5/12] Testing horizon=2d, threshold=1%
+  RoBERTa: F1=0.3317 (n=60660)
+  FinBERT: F1=0.3317 (n=60660)
+  Ensemble: F1=0.3317 (n=60660)
+
+[6/12] Testing horizon=2d, threshold=3%
+  RoBERTa: F1=0.8628 (n=60660)
+  FinBERT: F1=0.8628 (n=60660)
+  Ensemble: F1=0.8628 (n=60660)
+
+[7/12] Testing horizon=2d, threshold=5%
+  RoBERTa: F1=0.9699 (n=60660)
+  FinBERT: F1=0.9699 (n=60660)
+  Ensemble: F1=0.9699 (n=60660)
+
+[8/12] Testing horizon=2d, threshold=7%
+  RoBERTa: F1=0.9893 (n=60660)
+  FinBERT: F1=0.9893 (n=60660)
+  Ensemble: F1=0.9893 (n=60660)
+
+[9/12] Testing horizon=3d, threshold=1%
+  RoBERTa: F1=0.2810 (n=60660)
+  FinBERT: F1=0.2810 (n=60660)
+  Ensemble: F1=0.2810 (n=60660)
+
+[10/12] Testing horizon=3d, threshold=3%
+  RoBERTa: F1=0.8162 (n=60660)
+  FinBERT: F1=0.8162 (n=60660)
+  Ensemble: F1=0.8162 (n=60660)
+
+[11/12] Testing horizon=3d, threshold=5%
+  RoBERTa: F1=0.9460 (n=60660)
+  FinBERT: F1=0.9460 (n=60660)
+  Ensemble: F1=0.9460 (n=60660)
+
+[12/12] Testing horizon=3d, threshold=7%
+  RoBERTa: F1=0.9846 (n=60660)
+  FinBERT: F1=0.9846 (n=60660)
+  Ensemble: F1=0.9846 (n=60660)
+
+✓ Analysis complete: 1908 results
+
+Saving results...
+  ✓ results_complete.csv
+  ✓ results_overall.csv
+  ✓ results_per_company.csv
+  ✓ summary_statistics.xlsx
+
+Generating visualizations...
+  ✓ model_comparison.png
+  ✓ performance_by_horizon.png
+  ✓ performance_by_threshold.png
+  ✓ heatmap.png
+
+  Generating per-company plots...
+    Generated 5/20 company plots...
+    Generated 10/20 company plots...
+    Generated 15/20 company plots...
+    Generated 20/20 company plots...
+  ✓ Generated 20 individual company plots in ../analysis_results/companies/
+  ✓ top_companies_clean.png
+
+================================================================================
+SUMMARY
+================================================================================
+
+Best Configuration:
+  Model: RoBERTa
+  Horizon: 1 days
+  Threshold: 7%
+  F1 Score: 1.0000
+
+Average by Model:
+  RoBERTa: 0.8195
+  FinBERT: 0.8195
+  Ensemble: 0.8195
+
+Average by Horizon:
+  1 days: 0.8646
+  2 days: 0.8113
+  3 days: 0.7827
+
+Average by Threshold:
+  1%: 0.3950
+  3%: 0.9075
+  5%: 0.9812
+  7%: 0.9944
+
+================================================================================
+ANALYSIS COMPLETE!
+================================================================================
+
+Results saved to: ../analysis_results/
+End time: Tue 09 Dec 2025 07:42:31 PM EST
+========================================================================

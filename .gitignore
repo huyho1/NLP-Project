@@ -1,0 +1,12 @@
+checkpoint-*/
+*.pt
+__pycache__/
+*.safetensors
+models_trained/
+*.bin
+/Final/NLP_base/Datasets
+/Final/NLP_base/data_preprocessed
+/Final/NLP_weight/Datasets
+/Final/NLP_weight/data_preprocessed
+/Final/NLP_prepbase/Datasets
+/Final/NLP_prepbase/data_preprocessed

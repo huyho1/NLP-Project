@@ -1,0 +1,12 @@
+/cm/local/apps/slurm/var/spool/job1711956/slurm_script: line 28: module: command not found
+
+CondaError: Run 'conda init' before 'conda activate'
+
+Traceback (most recent call last):
+  File "preprocess_reddit_data.py", line 5, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'
+Traceback (most recent call last):
+  File "preprocess_reddit_data.py", line 5, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'

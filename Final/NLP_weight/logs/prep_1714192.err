@@ -1,0 +1,16 @@
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:296: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  df_temp = pd.read_csv(data_path)
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:296: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  df_temp = pd.read_csv(data_path)
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:100: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  self.df = pd.read_csv(reddit_csv_path)
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:296: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  df_temp = pd.read_csv(data_path)
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:100: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  self.df = pd.read_csv(reddit_csv_path)
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:296: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  df_temp = pd.read_csv(data_path)
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:296: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  df_temp = pd.read_csv(data_path)
+/home/dguevaraapaza/NLP_weight/analysis/run_preprocessing.py:100: DtypeWarning: Columns (0,1,5) have mixed types. Specify dtype option on import or set low_memory=False.
+  self.df = pd.read_csv(reddit_csv_path)

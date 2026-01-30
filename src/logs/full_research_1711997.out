@@ -1,0 +1,114 @@
+========================================================================
+REDDIT SENTIMENT ANALYSIS - FULL RESEARCH PIPELINE
+========================================================================
+Job ID: 1711997
+Node: gpu-5-27
+Start time: Sun 07 Dec 2025 02:41:22 PM EST
+
+
+========================================================================
+STEP 1: Preprocessing Data
+========================================================================
+
+
+================================================================================
+Processing 1/2: AAPL
+================================================================================
+Loaded 40386 Reddit comments
+
+Downloading price data for 1 tickers...
+  Downloading AAPL... (582 days)
+
+Successfully downloaded data for 1 tickers
+
+Calculated price movements for 5 time horizons
+
+Label distribution (threshold=3%, horizon=5d):
+label
+N     20474
+OP     8622
+UP     3782
+Name: count, dtype: int64
+
+Cleaning comment text...
+Removed 208 short comments
+Final dataset size: 32670 comments
+✗ AAPL failed: Cannot save file into a non-existent directory: '../results'
+
+================================================================================
+Processing 2/2: GOOG
+================================================================================
+Loaded 16008 Reddit comments
+
+Downloading price data for 1 tickers...
+  Downloading GOOG... (583 days)
+
+Successfully downloaded data for 1 tickers
+
+Calculated price movements for 5 time horizons
+
+Label distribution (threshold=3%, horizon=5d):
+label
+N     10749
+OP     1331
+UP      622
+Name: count, dtype: int64
+
+Cleaning comment text...
+Removed 78 short comments
+Final dataset size: 12624 comments
+✗ GOOG failed: Cannot save file into a non-existent directory: '../results'
+
+================================================================================
+Processing 1/2: AAPL
+================================================================================
+Loaded 40386 Reddit comments
+
+Downloading price data for 1 tickers...
+  Downloading AAPL... (582 days)
+
+Successfully downloaded data for 1 tickers
+
+Calculated price movements for 5 time horizons
+
+Label distribution (threshold=3%, horizon=5d):
+label
+N     20474
+OP     8622
+UP     3782
+Name: count, dtype: int64
+
+Cleaning comment text...
+Removed 208 short comments
+Final dataset size: 32670 comments
+✗ AAPL failed: Cannot save file into a non-existent directory: '../results'
+
+================================================================================
+Processing 2/2: GOOG
+================================================================================
+Loaded 16008 Reddit comments
+
+Downloading price data for 1 tickers...
+  Downloading GOOG... (583 days)
+
+Successfully downloaded data for 1 tickers
+
+Calculated price movements for 5 time horizons
+
+Label distribution (threshold=3%, horizon=5d):
+label
+N     10749
+OP     1331
+UP      622
+Name: count, dtype: int64
+
+Cleaning comment text...
+Removed 78 short comments
+Final dataset size: 12624 comments
+✗ GOOG failed: Cannot save file into a non-existent directory: '../results'
+
+========================================================================
+STEP 2: Model Training
+========================================================================
+
+ERROR: Training failed

@@ -1,0 +1,1799 @@
+========================================================================
+REDDIT SENTIMENT - DATA PREPROCESSING
+========================================================================
+Job ID: 1714655
+Node: gpu-5-26
+Start time: Tue 09 Dec 2025 04:32:50 PM EST
+
+Starting preprocessing pipeline...
+================================================================================
+REDDIT SENTIMENT PREPROCESSING PIPELINE
+================================================================================
+
+Configuration:
+  Sample range: 500 - 50,000
+  Min ticker length: 3
+  Time horizons: [1, 2, 3] days
+  Label horizon: 3 days
+  Price threshold: 3%
+================================================================================
+✓ Directories created
+
+Found 151 companies to analyze
+
+
+[1/151] Processing AMGN...
+
+================================================================================
+COMPANY: AMGN
+  Status: ✗ REJECTED
+  Reason: Too few samples (106 < 500)
+  Samples: 106
+  Ticker length: 4
+================================================================================
+
+[2/151] Processing AET...
+
+================================================================================
+COMPANY: AET
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,466
+  Ticker length: 3
+  Labels: OP=192, N=1609, UP=104
+  Price days: 582
+  Processing time: 2.5s
+================================================================================
+  ✓ AET processed successfully (2.5s)
+
+[3/151] Processing AMP...
+  → Random sample 50,000 (from 50,814, seed=42)
+
+================================================================================
+COMPANY: AMP
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 50,815
+  Ticker length: 3
+  Labels: OP=3302, N=33797, UP=1792
+  Price days: 583
+  Processing time: 44.0s
+================================================================================
+  ✓ AMP processed successfully (44.0s)
+
+[4/151] Processing MU...
+
+================================================================================
+COMPANY: MU
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 177
+  Ticker length: 2
+================================================================================
+
+[5/151] Processing PAYX...
+
+================================================================================
+COMPANY: PAYX
+  Status: ✗ REJECTED
+  Reason: Too few samples (45 < 500)
+  Samples: 45
+  Ticker length: 4
+================================================================================
+
+[6/151] Processing C...
+
+================================================================================
+COMPANY: C
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 123
+  Ticker length: 1
+================================================================================
+
+[7/151] Processing AEE...
+
+================================================================================
+COMPANY: AEE
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 4,808
+  Ticker length: 3
+  Labels: OP=101, N=3481, UP=91
+  Price days: 582
+  Processing time: 4.4s
+================================================================================
+  ✓ AEE processed successfully (4.4s)
+
+[8/151] Processing CINF...
+
+================================================================================
+COMPANY: CINF
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 23,928
+  Ticker length: 4
+  Labels: OP=780, N=17525, UP=324
+  Price days: 583
+  Processing time: 21.3s
+================================================================================
+  ✓ CINF processed successfully (21.3s)
+
+[9/151] Processing ADI...
+
+================================================================================
+COMPANY: ADI
+  Status: ✗ REJECTED
+  Reason: Too few samples (6 < 500)
+  Samples: 6
+  Ticker length: 3
+================================================================================
+
+[10/151] Processing AIG...
+
+================================================================================
+COMPANY: AIG
+  Status: ✗ REJECTED
+  Reason: Too few samples (437 < 500)
+  Samples: 437
+  Ticker length: 3
+================================================================================
+
+[11/151] Processing TGNA...
+
+================================================================================
+COMPANY: TGNA
+  Status: ✗ REJECTED
+  Reason: Too few samples (6 < 500)
+  Samples: 6
+  Ticker length: 4
+================================================================================
+
+[12/151] Processing MHK...
+
+================================================================================
+COMPANY: MHK
+  Status: ✗ REJECTED
+  Reason: Too few samples (126 < 500)
+  Samples: 126
+  Ticker length: 3
+================================================================================
+
+[13/151] Processing TER...
+
+================================================================================
+COMPANY: TER
+  Status: ✗ REJECTED
+  Reason: Too few samples (55 < 500)
+  Samples: 55
+  Ticker length: 3
+================================================================================
+
+[14/151] Processing GOOG...
+
+================================================================================
+COMPANY: GOOG
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 16,008
+  Ticker length: 4
+  Labels: OP=738, N=11617, UP=347
+  Price days: 583
+  Processing time: 13.9s
+================================================================================
+  ✓ GOOG processed successfully (13.9s)
+
+[15/151] Processing TGT...
+
+================================================================================
+COMPANY: TGT
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 14,345
+  Ticker length: 3
+  Labels: OP=230, N=10931, UP=271
+  Price days: 582
+  Processing time: 12.9s
+================================================================================
+  ✓ TGT processed successfully (12.9s)
+
+[16/151] Processing F...
+
+================================================================================
+COMPANY: F
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 2,759
+  Ticker length: 1
+================================================================================
+
+[17/151] Processing BEN...
+
+================================================================================
+COMPANY: BEN
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,130
+  Ticker length: 3
+  Labels: OP=86, N=728, UP=63
+  Price days: 582
+  Processing time: 1.2s
+================================================================================
+  ✓ BEN processed successfully (1.2s)
+
+[18/151] Processing FFIV...
+
+================================================================================
+COMPANY: FFIV
+  Status: ✗ REJECTED
+  Reason: Too few samples (12 < 500)
+  Samples: 12
+  Ticker length: 4
+================================================================================
+
+[19/151] Processing L...
+
+================================================================================
+COMPANY: L
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 4
+  Ticker length: 1
+================================================================================
+
+[20/151] Processing EBAY...
+
+================================================================================
+COMPANY: EBAY
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,072
+  Ticker length: 4
+  Labels: OP=176, N=630, UP=42
+  Price days: 577
+  Processing time: 1.1s
+================================================================================
+  ✓ EBAY processed successfully (1.1s)
+
+[21/151] Processing EA...
+
+================================================================================
+COMPANY: EA
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 656
+  Ticker length: 2
+================================================================================
+
+[22/151] Processing IP...
+
+================================================================================
+COMPANY: IP
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 379
+  Ticker length: 2
+================================================================================
+
+[23/151] Processing DRI...
+
+================================================================================
+COMPANY: DRI
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,462
+  Ticker length: 3
+  Labels: OP=42, N=1021, UP=34
+  Price days: 582
+  Processing time: 1.4s
+================================================================================
+  ✓ DRI processed successfully (1.4s)
+
+[24/151] Processing CME...
+
+================================================================================
+COMPANY: CME
+  Status: ✗ REJECTED
+  Reason: Too few samples (140 < 500)
+  Samples: 140
+  Ticker length: 3
+================================================================================
+
+[25/151] Processing FLS...
+
+================================================================================
+COMPANY: FLS
+  Status: ✗ REJECTED
+  Reason: Too few samples (2 < 500)
+  Samples: 2
+  Ticker length: 3
+================================================================================
+
+[26/151] Processing STX...
+
+================================================================================
+COMPANY: STX
+  Status: ✗ REJECTED
+  Reason: Too few samples (269 < 500)
+  Samples: 269
+  Ticker length: 3
+================================================================================
+
+[27/151] Processing DG...
+
+================================================================================
+COMPANY: DG
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 30
+  Ticker length: 2
+================================================================================
+
+[28/151] Processing TJX...
+
+================================================================================
+COMPANY: TJX
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 4,336
+  Ticker length: 3
+  Labels: OP=191, N=3131, UP=67
+  Price days: 582
+  Processing time: 4.0s
+================================================================================
+  ✓ TJX processed successfully (4.0s)
+
+[29/151] Processing AES...
+
+================================================================================
+COMPANY: AES
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 7,471
+  Ticker length: 3
+  Labels: OP=362, N=5274, UP=322
+  Price days: 582
+  Processing time: 7.0s
+================================================================================
+  ✓ AES processed successfully (7.0s)
+
+[30/151] Processing ROP...
+
+================================================================================
+COMPANY: ROP
+  Status: ✗ REJECTED
+  Reason: Too few samples (131 < 500)
+  Samples: 131
+  Ticker length: 3
+================================================================================
+
+[31/151] Processing OKE...
+
+================================================================================
+COMPANY: OKE
+  Status: ✗ REJECTED
+  Reason: Too few samples (9 < 500)
+  Samples: 9
+  Ticker length: 3
+================================================================================
+
+[32/151] Processing AMZN...
+
+================================================================================
+COMPANY: AMZN
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,027
+  Ticker length: 4
+  Labels: OP=129, N=644, UP=67
+  Price days: 582
+  Processing time: 1.1s
+================================================================================
+  ✓ AMZN processed successfully (1.1s)
+
+[33/151] Processing KR...
+
+================================================================================
+COMPANY: KR
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 4,422
+  Ticker length: 2
+================================================================================
+
+[34/151] Processing DOV...
+
+================================================================================
+COMPANY: DOV
+  Status: ✗ REJECTED
+  Reason: Too few samples (129 < 500)
+  Samples: 129
+  Ticker length: 3
+================================================================================
+
+[35/151] Processing V...
+
+================================================================================
+COMPANY: V
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 3,061
+  Ticker length: 1
+================================================================================
+
+[36/151] Processing IBM...
+
+================================================================================
+COMPANY: IBM
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 908
+  Ticker length: 3
+  Labels: OP=18, N=703, UP=18
+  Price days: 582
+  Processing time: 1.1s
+================================================================================
+  ✓ IBM processed successfully (1.1s)
+
+[37/151] Processing MSFT...
+
+================================================================================
+COMPANY: MSFT
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 3,821
+  Ticker length: 4
+  Labels: OP=289, N=2600, UP=165
+  Price days: 582
+  Processing time: 3.5s
+================================================================================
+  ✓ MSFT processed successfully (3.5s)
+
+[38/151] Processing SO...
+
+================================================================================
+COMPANY: SO
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 622,541
+  Ticker length: 2
+================================================================================
+
+[39/151] Processing TSN...
+
+================================================================================
+COMPANY: TSN
+  Status: ✗ REJECTED
+  Reason: Too few samples (16 < 500)
+  Samples: 16
+  Ticker length: 3
+================================================================================
+
+[40/151] Processing HD...
+
+================================================================================
+COMPANY: HD
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 9,851
+  Ticker length: 2
+================================================================================
+
+[41/151] Processing GNW...
+
+================================================================================
+COMPANY: GNW
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 544
+  Ticker length: 3
+  Labels: OP=83, N=293, UP=44
+  Price days: 581
+  Processing time: 0.6s
+================================================================================
+  ✓ GNW processed successfully (0.6s)
+
+[42/151] Processing ALL...
+  → Random sample 50,000 (from 300,418, seed=42)
+
+================================================================================
+COMPANY: ALL
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 300,419
+  Ticker length: 3
+  Labels: OP=2302, N=36696, UP=285
+  Price days: 583
+  Processing time: 46.6s
+================================================================================
+  ✓ ALL processed successfully (46.6s)
+
+[43/151] Processing LRCX...
+
+================================================================================
+COMPANY: LRCX
+  Status: ✗ REJECTED
+  Reason: Too few samples (2 < 500)
+  Samples: 2
+  Ticker length: 4
+================================================================================
+
+[44/151] Processing TRIP...
+
+================================================================================
+COMPANY: TRIP
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,839
+  Ticker length: 4
+  Labels: OP=473, N=1536, UP=263
+  Price days: 580
+  Processing time: 2.6s
+================================================================================
+  ✓ TRIP processed successfully (2.6s)
+
+[45/151] Processing MA...
+
+================================================================================
+COMPANY: MA
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 2,106
+  Ticker length: 2
+================================================================================
+
+[46/151] Processing AFL...
+
+================================================================================
+COMPANY: AFL
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 583
+  Ticker length: 3
+  Labels: OP=34, N=375, UP=37
+  Price days: 581
+  Processing time: 0.7s
+================================================================================
+  ✓ AFL processed successfully (0.7s)
+
+[47/151] Processing PGR...
+
+================================================================================
+COMPANY: PGR
+  Status: ✗ REJECTED
+  Reason: Too few samples (472 < 500)
+  Samples: 472
+  Ticker length: 3
+================================================================================
+
+[48/151] Processing FMC...
+
+================================================================================
+COMPANY: FMC
+  Status: ✗ REJECTED
+  Reason: Too few samples (3 < 500)
+  Samples: 3
+  Ticker length: 3
+================================================================================
+
+[49/151] Processing MOS...
+
+================================================================================
+COMPANY: MOS
+  Status: ✗ REJECTED
+  Reason: Too few samples (205 < 500)
+  Samples: 205
+  Ticker length: 3
+================================================================================
+
+[50/151] Processing DLTR...
+
+================================================================================
+COMPANY: DLTR
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 3,002
+  Ticker length: 4
+  Labels: OP=160, N=2081, UP=149
+  Price days: 582
+  Processing time: 2.9s
+================================================================================
+  ✓ DLTR processed successfully (2.9s)
+
+[51/151] Processing XRAY...
+
+================================================================================
+COMPANY: XRAY
+  Status: ✗ REJECTED
+  Reason: Too few samples (24 < 500)
+  Samples: 24
+  Ticker length: 4
+================================================================================
+
+[52/151] Processing PRU...
+
+================================================================================
+COMPANY: PRU
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 530
+  Ticker length: 3
+  Labels: OP=46, N=332, UP=26
+  Price days: 581
+  Processing time: 0.6s
+================================================================================
+  ✓ PRU processed successfully (0.6s)
+
+[53/151] Processing DUK...
+
+================================================================================
+COMPANY: DUK
+  Status: ✗ REJECTED
+  Reason: Too few samples (80 < 500)
+  Samples: 80
+  Ticker length: 3
+================================================================================
+
+[54/151] Processing FSLR...
+
+================================================================================
+COMPANY: FSLR
+  Status: ✗ REJECTED
+  Reason: Too few samples (473 < 500)
+  Samples: 473
+  Ticker length: 4
+================================================================================
+
+[55/151] Processing MMM...
+
+================================================================================
+COMPANY: MMM
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,559
+  Ticker length: 3
+  Labels: OP=14, N=1208, UP=6
+  Price days: 583
+  Processing time: 1.6s
+================================================================================
+  ✓ MMM processed successfully (1.6s)
+
+[56/151] Processing AAPL...
+
+================================================================================
+COMPANY: AAPL
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 40,387
+  Ticker length: 4
+  Labels: OP=4508, N=24746, UP=3624
+  Price days: 582
+  Processing time: 35.2s
+================================================================================
+  ✓ AAPL processed successfully (35.2s)
+
+[57/151] Processing MAT...
+
+================================================================================
+COMPANY: MAT
+  Status: ✗ REJECTED
+  Reason: Too few samples (82 < 500)
+  Samples: 82
+  Ticker length: 3
+================================================================================
+
+[58/151] Processing BA...
+
+================================================================================
+COMPANY: BA
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 1,649
+  Ticker length: 2
+================================================================================
+
+[59/151] Processing NEE...
+
+================================================================================
+COMPANY: NEE
+  Status: ✗ REJECTED
+  Reason: Too few samples (18 < 500)
+  Samples: 18
+  Ticker length: 3
+================================================================================
+
+[60/151] Processing HSY...
+
+================================================================================
+COMPANY: HSY
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 606
+  Ticker length: 3
+  Labels: OP=10, N=491, UP=7
+  Price days: 575
+  Processing time: 0.9s
+================================================================================
+  ✓ HSY processed successfully (0.9s)
+
+[61/151] Processing ETN...
+
+================================================================================
+COMPANY: ETN
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 836
+  Ticker length: 3
+  Labels: OP=80, N=543, UP=41
+  Price days: 582
+  Processing time: 0.9s
+================================================================================
+  ✓ ETN processed successfully (0.9s)
+
+[62/151] Processing KIM...
+
+================================================================================
+COMPANY: KIM
+  Status: ✗ REJECTED
+  Reason: Too few samples (45 < 500)
+  Samples: 45
+  Ticker length: 3
+================================================================================
+
+[63/151] Processing BAC...
+
+================================================================================
+COMPANY: BAC
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,975
+  Ticker length: 3
+  Labels: OP=433, N=1686, UP=264
+  Price days: 582
+  Processing time: 3.0s
+================================================================================
+  ✓ BAC processed successfully (3.0s)
+
+[64/151] Processing MDLZ...
+
+================================================================================
+COMPANY: MDLZ
+  Status: ✗ REJECTED
+  Reason: Too few samples (31 < 500)
+  Samples: 31
+  Ticker length: 4
+================================================================================
+
+[65/151] Processing IVZ...
+
+================================================================================
+COMPANY: IVZ
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 509
+  Ticker length: 3
+  Labels: OP=35, N=324, UP=29
+  Price days: 581
+  Processing time: 0.7s
+================================================================================
+  ✓ IVZ processed successfully (0.7s)
+
+[66/151] Processing PRGO...
+
+================================================================================
+COMPANY: PRGO
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 509
+  Ticker length: 4
+  Labels: OP=38, N=364, UP=16
+  Price days: 574
+  Processing time: 0.6s
+================================================================================
+  ✓ PRGO processed successfully (0.6s)
+
+[67/151] Processing A...
+
+================================================================================
+COMPANY: A
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 1,012
+  Ticker length: 1
+================================================================================
+
+[68/151] Processing NVDA...
+
+================================================================================
+COMPANY: NVDA
+  Status: ✗ REJECTED
+  Reason: Too few samples (409 < 500)
+  Samples: 409
+  Ticker length: 4
+================================================================================
+
+[69/151] Processing GRMN...
+
+================================================================================
+COMPANY: GRMN
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 3,891
+  Ticker length: 4
+  Labels: OP=354, N=2569, UP=236
+  Price days: 583
+  Processing time: 3.6s
+================================================================================
+  ✓ GRMN processed successfully (3.6s)
+
+[70/151] Processing PNC...
+
+================================================================================
+COMPANY: PNC
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 782
+  Ticker length: 3
+  Labels: OP=49, N=535, UP=18
+  Price days: 581
+  Processing time: 0.9s
+================================================================================
+  ✓ PNC processed successfully (0.9s)
+
+[71/151] Processing AA...
+
+================================================================================
+COMPANY: AA
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 782
+  Ticker length: 2
+================================================================================
+
+[72/151] Processing HCA...
+
+================================================================================
+COMPANY: HCA
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,027
+  Ticker length: 3
+  Labels: OP=105, N=606, UP=70
+  Price days: 582
+  Processing time: 1.0s
+================================================================================
+  ✓ HCA processed successfully (1.0s)
+
+[73/151] Processing GE...
+
+================================================================================
+COMPANY: GE
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 1,381
+  Ticker length: 2
+================================================================================
+
+[74/151] Processing SLM...
+
+================================================================================
+COMPANY: SLM
+  Status: ✗ REJECTED
+  Reason: Too few samples (53 < 500)
+  Samples: 53
+  Ticker length: 3
+================================================================================
+
+[75/151] Processing BMS...
+
+================================================================================
+COMPANY: BMS
+  Status: ✗ REJECTED
+  Reason: Too few samples (112 < 500)
+  Samples: 112
+  Ticker length: 3
+================================================================================
+
+[76/151] Processing DTE...
+
+================================================================================
+COMPANY: DTE
+  Status: ✗ REJECTED
+  Reason: Too few samples (9 < 500)
+  Samples: 9
+  Ticker length: 3
+================================================================================
+
+[77/151] Processing FDX...
+
+================================================================================
+COMPANY: FDX
+  Status: ✗ REJECTED
+  Reason: Too few samples (205 < 500)
+  Samples: 205
+  Ticker length: 3
+================================================================================
+
+[78/151] Processing NFLX...
+
+================================================================================
+COMPANY: NFLX
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 3,284
+  Ticker length: 4
+  Labels: OP=693, N=1366, UP=609
+  Price days: 582
+  Processing time: 3.0s
+================================================================================
+  ✓ NFLX processed successfully (3.0s)
+
+[79/151] Processing INTC...
+
+================================================================================
+COMPANY: INTC
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,523
+  Ticker length: 4
+  Labels: OP=128, N=1704, UP=129
+  Price days: 582
+  Processing time: 2.4s
+================================================================================
+  ✓ INTC processed successfully (2.4s)
+
+[80/151] Processing PPG...
+
+================================================================================
+COMPANY: PPG
+  Status: ✗ REJECTED
+  Reason: Too few samples (5 < 500)
+  Samples: 5
+  Ticker length: 3
+================================================================================
+
+[81/151] Processing KEY...
+
+================================================================================
+COMPANY: KEY
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 5,140
+  Ticker length: 3
+  Labels: OP=355, N=3402, UP=226
+  Price days: 583
+  Processing time: 4.8s
+================================================================================
+  ✓ KEY processed successfully (4.8s)
+
+[82/151] Processing TXN...
+
+================================================================================
+COMPANY: TXN
+  Status: ✗ REJECTED
+  Reason: Too few samples (147 < 500)
+  Samples: 147
+  Ticker length: 3
+================================================================================
+
+[83/151] Processing INTU...
+
+================================================================================
+COMPANY: INTU
+  Status: ✗ REJECTED
+  Reason: Too few samples (413 < 500)
+  Samples: 413
+  Ticker length: 4
+================================================================================
+
+[84/151] Processing NRG...
+
+================================================================================
+COMPANY: NRG
+  Status: ✗ REJECTED
+  Reason: Too few samples (13 < 500)
+  Samples: 13
+  Ticker length: 3
+================================================================================
+
+[85/151] Processing CAT...
+
+================================================================================
+COMPANY: CAT
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,070
+  Ticker length: 3
+  Labels: OP=76, N=718, UP=61
+  Price days: 581
+  Processing time: 1.1s
+================================================================================
+  ✓ CAT processed successfully (1.1s)
+
+[86/151] Processing IFF...
+
+================================================================================
+COMPANY: IFF
+  Status: ✗ REJECTED
+  Reason: Too few samples (16 < 500)
+  Samples: 16
+  Ticker length: 3
+================================================================================
+
+[87/151] Processing APA...
+
+================================================================================
+COMPANY: APA
+  Status: ✗ REJECTED
+  Reason: Too few samples (53 < 500)
+  Samples: 53
+  Ticker length: 3
+================================================================================
+
+[88/151] Processing COST...
+  → Random sample 50,000 (from 69,610, seed=42)
+
+================================================================================
+COMPANY: COST
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 69,611
+  Ticker length: 4
+  Labels: OP=944, N=37241, UP=1229
+  Price days: 583
+  Processing time: 44.8s
+================================================================================
+  ✓ COST processed successfully (44.8s)
+
+[89/151] Processing COF...
+
+================================================================================
+COMPANY: COF
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 529
+  Ticker length: 3
+  Labels: OP=30, N=346, UP=29
+  Price days: 581
+  Processing time: 0.7s
+================================================================================
+  ✓ COF processed successfully (0.7s)
+
+[90/151] Processing ES...
+
+================================================================================
+COMPANY: ES
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 2,346
+  Ticker length: 2
+================================================================================
+
+[91/151] Processing MET...
+
+================================================================================
+COMPANY: MET
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,252
+  Ticker length: 3
+  Labels: OP=220, N=1410, UP=130
+  Price days: 582
+  Processing time: 2.1s
+================================================================================
+  ✓ MET processed successfully (2.1s)
+
+[92/151] Processing ACN...
+
+================================================================================
+COMPANY: ACN
+  Status: ✗ REJECTED
+  Reason: Too few samples (34 < 500)
+  Samples: 34
+  Ticker length: 3
+================================================================================
+
+[93/151] Processing CMS...
+
+================================================================================
+COMPANY: CMS
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 3,765
+  Ticker length: 3
+  Labels: OP=35, N=2932, UP=36
+  Price days: 582
+  Processing time: 3.6s
+================================================================================
+  ✓ CMS processed successfully (3.6s)
+
+[94/151] Processing EQT...
+
+================================================================================
+COMPANY: EQT
+  Status: ✗ REJECTED
+  Reason: Too few samples (4 < 500)
+  Samples: 4
+  Ticker length: 3
+================================================================================
+
+[95/151] Processing BAX...
+
+================================================================================
+COMPANY: BAX
+  Status: ✗ REJECTED
+  Reason: Too few samples (24 < 500)
+  Samples: 24
+  Ticker length: 3
+================================================================================
+
+[96/151] Processing CLX...
+
+================================================================================
+COMPANY: CLX
+  Status: ✗ REJECTED
+  Reason: Too few samples (12 < 500)
+  Samples: 12
+  Ticker length: 3
+================================================================================
+
+[97/151] Processing PSA...
+
+================================================================================
+COMPANY: PSA
+  Status: ✗ REJECTED
+  Reason: Too few samples (143 < 500)
+  Samples: 143
+  Ticker length: 3
+================================================================================
+
+[98/151] Processing HPQ...
+
+================================================================================
+COMPANY: HPQ
+  Status: ✗ REJECTED
+  Reason: Too few samples (322 < 500)
+  Samples: 322
+  Ticker length: 3
+================================================================================
+
+[99/151] Processing EOG...
+
+================================================================================
+COMPANY: EOG
+  Status: ✗ REJECTED
+  Reason: Too few samples (334 < 500)
+  Samples: 334
+  Ticker length: 3
+================================================================================
+
+[100/151] Processing NI...
+
+================================================================================
+COMPANY: NI
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 53
+  Ticker length: 2
+================================================================================
+
+[101/151] Processing UNM...
+
+================================================================================
+COMPANY: UNM
+  Status: ✗ REJECTED
+  Reason: Too few samples (2 < 500)
+  Samples: 2
+  Ticker length: 3
+================================================================================
+
+[102/151] Processing MAC...
+
+================================================================================
+COMPANY: MAC
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 802
+  Ticker length: 3
+  Labels: OP=23, N=587, UP=27
+  Price days: 576
+  Processing time: 1.0s
+================================================================================
+  ✓ MAC processed successfully (1.0s)
+
+[103/151] Processing ROST...
+
+================================================================================
+COMPANY: ROST
+  Status: ✗ REJECTED
+  Reason: Too few samples (26 < 500)
+  Samples: 26
+  Ticker length: 4
+================================================================================
+
+[104/151] Processing GLW...
+
+================================================================================
+COMPANY: GLW
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,252
+  Ticker length: 3
+  Labels: OP=97, N=829, UP=54
+  Price days: 580
+  Processing time: 1.3s
+================================================================================
+  ✓ GLW processed successfully (1.3s)
+
+[105/151] Processing NTAP...
+
+================================================================================
+COMPANY: NTAP
+  Status: ✗ REJECTED
+  Reason: Too few samples (30 < 500)
+  Samples: 30
+  Ticker length: 4
+================================================================================
+
+[106/151] Processing UPS...
+
+================================================================================
+COMPANY: UPS
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,723
+  Ticker length: 3
+  Labels: OP=35, N=1299, UP=15
+  Price days: 581
+  Processing time: 1.7s
+================================================================================
+  ✓ UPS processed successfully (1.7s)
+
+[107/151] Processing AON...
+
+================================================================================
+COMPANY: AON
+  Status: ✗ REJECTED
+  Reason: Too few samples (27 < 500)
+  Samples: 27
+  Ticker length: 3
+================================================================================
+
+[108/151] Processing RRC...
+
+================================================================================
+COMPANY: RRC
+  Status: ✗ REJECTED
+  Reason: Too few samples (326 < 500)
+  Samples: 326
+  Ticker length: 3
+================================================================================
+
+[109/151] Processing KO...
+
+================================================================================
+COMPANY: KO
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 973
+  Ticker length: 2
+================================================================================
+
+[110/151] Processing GIS...
+
+================================================================================
+COMPANY: GIS
+  Status: ✗ REJECTED
+  Reason: Too few samples (161 < 500)
+  Samples: 161
+  Ticker length: 3
+================================================================================
+
+[111/151] Processing NKE...
+
+================================================================================
+COMPANY: NKE
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 587
+  Ticker length: 3
+  Labels: OP=21, N=414, UP=27
+  Price days: 568
+  Processing time: 0.7s
+================================================================================
+  ✓ NKE processed successfully (0.7s)
+
+[112/151] Processing WFC...
+
+================================================================================
+COMPANY: WFC
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,196
+  Ticker length: 3
+  Labels: OP=97, N=1488, UP=43
+  Price days: 582
+  Processing time: 2.2s
+================================================================================
+  ✓ WFC processed successfully (2.2s)
+
+[113/151] Processing RHI...
+
+================================================================================
+COMPANY: RHI
+  Status: ✗ REJECTED
+  Reason: Too few samples (35 < 500)
+  Samples: 35
+  Ticker length: 3
+================================================================================
+
+[114/151] Processing AMD...
+
+================================================================================
+COMPANY: AMD
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,000
+  Ticker length: 3
+  Labels: OP=359, N=833, UP=345
+  Price days: 580
+  Processing time: 1.8s
+================================================================================
+  ✓ AMD processed successfully (1.8s)
+
+[115/151] Processing KMX...
+
+================================================================================
+COMPANY: KMX
+  Status: ✗ REJECTED
+  Reason: Too few samples (179 < 500)
+  Samples: 179
+  Ticker length: 3
+================================================================================
+
+[116/151] Processing BXP...
+
+================================================================================
+COMPANY: BXP
+  Status: ✗ REJECTED
+  Reason: Too few samples (2 < 500)
+  Samples: 2
+  Ticker length: 3
+================================================================================
+
+[117/151] Processing ED...
+
+================================================================================
+COMPANY: ED
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 1,469
+  Ticker length: 2
+================================================================================
+
+[118/151] Processing WAT...
+
+================================================================================
+COMPANY: WAT
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 554
+  Ticker length: 3
+  Labels: OP=20, N=399, UP=17
+  Price days: 581
+  Processing time: 0.6s
+================================================================================
+  ✓ WAT processed successfully (0.6s)
+
+[119/151] Processing PLD...
+
+================================================================================
+COMPANY: PLD
+  Status: ✗ REJECTED
+  Reason: Too few samples (46 < 500)
+  Samples: 46
+  Ticker length: 3
+================================================================================
+
+[120/151] Processing AN...
+
+================================================================================
+COMPANY: AN
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 519,407
+  Ticker length: 2
+================================================================================
+
+[121/151] Processing R...
+
+================================================================================
+COMPANY: R
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 2,427
+  Ticker length: 1
+================================================================================
+
+[122/151] Processing DIS...
+
+================================================================================
+COMPANY: DIS
+  Status: ✗ REJECTED
+  Reason: Too few samples (270 < 500)
+  Samples: 270
+  Ticker length: 3
+================================================================================
+
+[123/151] Processing REGN...
+
+================================================================================
+COMPANY: REGN
+  Status: ✗ REJECTED
+  Reason: Too few samples (11 < 500)
+  Samples: 11
+  Ticker length: 4
+================================================================================
+
+[124/151] Processing MO...
+
+================================================================================
+COMPANY: MO
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 4,954
+  Ticker length: 2
+================================================================================
+
+[125/151] Processing CSCO...
+
+================================================================================
+COMPANY: CSCO
+  Status: ✗ REJECTED
+  Reason: Too few samples (308 < 500)
+  Samples: 308
+  Ticker length: 4
+================================================================================
+
+[126/151] Processing XYL...
+
+================================================================================
+COMPANY: XYL
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,119
+  Ticker length: 3
+  Labels: OP=73, N=807, UP=38
+  Price days: 582
+  Processing time: 1.1s
+================================================================================
+  ✓ XYL processed successfully (1.1s)
+
+[127/151] Processing ICE...
+
+================================================================================
+COMPANY: ICE
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 562
+  Ticker length: 3
+  Labels: OP=38, N=396, UP=29
+  Price days: 579
+  Processing time: 0.7s
+================================================================================
+  ✓ ICE processed successfully (0.7s)
+
+[128/151] Processing D...
+
+================================================================================
+COMPANY: D
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 49
+  Ticker length: 1
+================================================================================
+
+[129/151] Processing CTAS...
+
+================================================================================
+COMPANY: CTAS
+  Status: ✗ REJECTED
+  Reason: Too few samples (17 < 500)
+  Samples: 17
+  Ticker length: 4
+================================================================================
+
+[130/151] Processing HAS...
+  → Random sample 50,000 (from 198,558, seed=42)
+
+================================================================================
+COMPANY: HAS
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 198,559
+  Ticker length: 3
+  Labels: OP=4015, N=33666, UP=1437
+  Price days: 583
+  Processing time: 46.3s
+================================================================================
+  ✓ HAS processed successfully (46.3s)
+
+[131/151] Processing FTI...
+
+================================================================================
+COMPANY: FTI
+  Status: ✗ REJECTED
+  Reason: Too few samples (5 < 500)
+  Samples: 5
+  Ticker length: 3
+================================================================================
+
+[132/151] Processing AXP...
+
+================================================================================
+COMPANY: AXP
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 826
+  Ticker length: 3
+  Labels: OP=42, N=575, UP=12
+  Price days: 582
+  Processing time: 0.9s
+================================================================================
+  ✓ AXP processed successfully (0.9s)
+
+[133/151] Processing HUM...
+
+================================================================================
+COMPANY: HUM
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 2,449
+  Ticker length: 3
+  Labels: OP=174, N=1565, UP=157
+  Price days: 582
+  Processing time: 2.4s
+================================================================================
+  ✓ HUM processed successfully (2.4s)
+
+[134/151] Processing VTR...
+
+================================================================================
+COMPANY: VTR
+  Status: ✗ REJECTED
+  Reason: Too few samples (50 < 500)
+  Samples: 50
+  Ticker length: 3
+================================================================================
+
+[135/151] Processing GS...
+
+================================================================================
+COMPANY: GS
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 838
+  Ticker length: 2
+================================================================================
+
+[136/151] Processing PWR...
+
+================================================================================
+COMPANY: PWR
+  Status: ✗ REJECTED
+  Reason: Too few samples (12 < 500)
+  Samples: 12
+  Ticker length: 3
+================================================================================
+
+[137/151] Processing SBUX...
+
+================================================================================
+COMPANY: SBUX
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 1,052
+  Ticker length: 4
+  Labels: OP=76, N=719, UP=34
+  Price days: 572
+  Processing time: 1.1s
+================================================================================
+  ✓ SBUX processed successfully (1.1s)
+
+[138/151] Processing ADBE...
+
+================================================================================
+COMPANY: ADBE
+  Status: ✗ REJECTED
+  Reason: Too few samples (32 < 500)
+  Samples: 32
+  Ticker length: 4
+================================================================================
+
+[139/151] Processing GM...
+
+================================================================================
+COMPANY: GM
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 1,173
+  Ticker length: 2
+================================================================================
+
+[140/151] Processing CMCSA...
+
+================================================================================
+COMPANY: CMCSA
+  Status: ✗ REJECTED
+  Reason: Too few samples (465 < 500)
+  Samples: 465
+  Ticker length: 5
+================================================================================
+
+[141/151] Processing VZ...
+
+================================================================================
+COMPANY: VZ
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 608
+  Ticker length: 2
+================================================================================
+
+[142/151] Processing RIG...
+
+================================================================================
+COMPANY: RIG
+  Status: ✗ REJECTED
+  Reason: Too few samples (310 < 500)
+  Samples: 310
+  Ticker length: 3
+================================================================================
+
+[143/151] Processing PM...
+
+================================================================================
+COMPANY: PM
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 3,578
+  Ticker length: 2
+================================================================================
+
+[144/151] Processing MCHP...
+
+================================================================================
+COMPANY: MCHP
+  Status: ✗ REJECTED
+  Reason: Too few samples (59 < 500)
+  Samples: 59
+  Ticker length: 4
+================================================================================
+
+[145/151] Processing EQIX...
+
+================================================================================
+COMPANY: EQIX
+  Status: ✓ PROCESSED
+  Reason: Success
+  Samples: 8,768
+  Ticker length: 4
+  Labels: OP=997, N=5152, UP=719
+  Price days: 583
+  Processing time: 8.0s
+================================================================================
+  ✓ EQIX processed successfully (8.0s)
+
+[146/151] Processing MS...
+
+================================================================================
+COMPANY: MS
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 1,981
+  Ticker length: 2
+================================================================================
+
+[147/151] Processing K...
+
+================================================================================
+COMPANY: K
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 465
+  Ticker length: 1
+================================================================================
+
+[148/151] Processing O...
+
+================================================================================
+COMPANY: O
+  Status: ✗ REJECTED
+  Reason: Ticker too short (1 < 3)
+  Samples: 12
+  Ticker length: 1
+================================================================================
+
+[149/151] Processing EMR...
+
+================================================================================
+COMPANY: EMR
+  Status: ✗ REJECTED
+  Reason: Too few samples (33 < 500)
+  Samples: 33
+  Ticker length: 3
+================================================================================
+
+[150/151] Processing AVGO...
+
+================================================================================
+COMPANY: AVGO
+  Status: ✗ REJECTED
+  Reason: Too few samples (110 < 500)
+  Samples: 110
+  Ticker length: 4
+================================================================================
+
+[151/151] Processing WM...
+
+================================================================================
+COMPANY: WM
+  Status: ✗ REJECTED
+  Reason: Ticker too short (2 < 3)
+  Samples: 109
+  Ticker length: 2
+================================================================================
+
+================================================================================
+PROCESSING SUMMARY
+================================================================================
+Total companies: 151
+Processed: 52
+Rejected: 99
+================================================================================
+
+
+Generating statistics...
+  ✓ Saved: ../data_statistics/processing_summary.csv
+  ✓ Saved: ../data_statistics/accepted_companies.csv
+  ✓ Saved: ../data_statistics/processing_stats.txt
+  ✓ Saved: ../data_statistics/ticker_analysis.csv
+
+Generating visualizations...
+  ✓ Saved: ../data_statistics/sample_distribution.png
+  ✓ Saved: ../data_statistics/label_distribution.png
+  ✓ Saved: ../data_statistics/processing_timeline.png
+
+================================================================================
+PREPROCESSING COMPLETED
+Total time: 6.1 minutes
+================================================================================
+
+================================================================================
+PREPROCESSING COMPLETE!
+================================================================================
+
+Output directories:
+  - Processed data: ../data_preprocessed/
+  - Statistics: ../data_statistics/
+  - Logs: ../logs/
+
+Check logs and statistics for detailed results.
+================================================================================
+
+========================================================================
+PREPROCESSING COMPLETED SUCCESSFULLY
+========================================================================
+
+Output files:
+  - Processed data: ../data_preprocessed/*.csv
+  - Statistics: ../data_statistics/*.csv, *.png
+  - Logs: ../logs/preprocess_*.log
+
+Next steps:
+  1. Review statistics: ls -lh ../data_statistics/
+  2. Check log: cat ../logs/preprocess_*.log
+  3. Run training: sbatch run_training.sh
+
+End time: Tue 09 Dec 2025 04:38:57 PM EST
+========================================================================
